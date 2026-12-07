@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/
+*.code-workspace
+
+# Archivos generados / locales
+*.db
+*.sqlite3
+.env
+19-proyecto-python/sistema_calidad/evidencias/
+
+# Repositorio independiente (tiene su propio .git y su propio remoto)
+registro-adso/
